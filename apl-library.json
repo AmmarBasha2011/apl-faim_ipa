@@ -1,0 +1,20 @@
+{
+  "name": "faim_ipa",
+  "package": "faim-ipa",
+  "version": "1.0.0",
+  "title": "مكتبة faim_ipa للغة APL",
+  "description": "مكتبة faim_ipa للغة APL. كلمات عربية للغة APL تلف حزمة faim_ipa.",
+  "entry": "faim_ipa_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "faim-ipa"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "faim_ipa"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-faim_ipa"
+}
