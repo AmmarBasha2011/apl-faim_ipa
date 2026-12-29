@@ -1,3 +1,5 @@
+Last updated: 2026-12-27
+
 # مكتبة faim_ipa للغة APL
 
 مكتبة faim_ipa للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `faim_ipa`.
